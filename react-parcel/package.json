@@ -1,0 +1,19 @@
+{
+  "name": "react-parcel",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "parcel index.js",
+    "build": "parcel build index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
